@@ -1,0 +1,102 @@
+{
+  "title": "Professional Expertise",
+  "label": "SOFTWARE / AI / INFRASTRUCTURE / MEDIA / SEO / LEADERSHIP",
+  "cards": [
+    {
+      "id": "software",
+      "icon": "code",
+      "accent": "#43ead3",
+      "kind": "TECHNICAL SKILLS",
+      "title": "Software & Enterprise Systems",
+      "summary": ["Business software built around how a company", "works, from the data model to daily support."],
+      "items": [
+        "Full-stack software and web development",
+        "Custom CRM and ERP systems",
+        "Accounting software design and development",
+        "Large-scale business automation systems",
+        "Enterprise software solutions",
+        "Web and application technical support"
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "bot",
+      "accent": "#9b6cff",
+      "kind": "TECHNICAL SKILLS",
+      "title": "AI Engineering & Automation",
+      "summary": ["AI agents and features that take on real tasks", "inside existing business workflows."],
+      "items": [
+        "AI agent architecture and development",
+        "AI-powered application development",
+        "AI integration into business workflows",
+        "Intelligent process automation",
+        "AI tooling and platforms",
+        "Prototyping with emerging technologies"
+      ]
+    },
+    {
+      "id": "infrastructure",
+      "icon": "network",
+      "accent": "#4387ff",
+      "kind": "PRACTICAL EXPERIENCE",
+      "title": "Infrastructure, Cloud & Security",
+      "summary": ["Networks, cloud and devices: planned, installed,", "secured and kept running."],
+      "items": [
+        "Network design, deployment and administration",
+        "Structured cabling and active equipment",
+        "Network security and cybersecurity",
+        "Cloud infrastructure for businesses",
+        "Operating system and IT platform administration",
+        "CCTV systems and laptop hardware repair"
+      ]
+    },
+    {
+      "id": "leadership",
+      "icon": "users",
+      "accent": "#32d8ef",
+      "kind": "PROFESSIONAL CAPABILITIES",
+      "title": "Technical Leadership & Consulting",
+      "summary": ["Turning business problems into technical plans,", "and helping teams carry them out."],
+      "items": [
+        "IT team mentorship",
+        "Technical team coordination",
+        "IT consulting and problem solving",
+        "Business process optimization",
+        "Enterprise IT solution planning",
+        "Infrastructure planning and management"
+      ]
+    },
+    {
+      "id": "media",
+      "icon": "clapper",
+      "accent": "#ff6b48",
+      "kind": "PRACTICAL EXPERIENCE",
+      "title": "Digital Media & Content Production",
+      "summary": ["Content taken from the first script to the", "published video, and the channel behind it."],
+      "items": [
+        "Videography and video production",
+        "Scriptwriting and storytelling",
+        "Content strategy and production",
+        "Social media content development",
+        "Instagram and YouTube channel management",
+        "Social media strategy and growth"
+      ]
+    },
+    {
+      "id": "seo",
+      "icon": "search",
+      "accent": "#f2dc56",
+      "kind": "PRACTICAL EXPERIENCE",
+      "title": "SEO & Digital Marketing",
+      "summary": ["Websites and articles that are easy to find,", "backed by a clear content plan."],
+      "items": [
+        "Search engine optimization (SEO)",
+        "Digital marketing strategy",
+        "Content marketing",
+        "Website content planning and management",
+        "Blogging and technical article writing",
+        "Advertising and print industry experience"
+      ]
+    }
+  ]
+}
