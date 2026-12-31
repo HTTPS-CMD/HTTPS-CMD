@@ -1,0 +1,44 @@
+name: Update Aqua Launch
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # every day at 03:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - run: pip install -r scripts/requirements.txt
+
+      - name: Generate panels
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate.py
+
+      # The banner only changes when config.json or the portrait does,
+      # so the daily run commits the two stats panels only.
+      - name: Commit refreshed stats
+        run: |
+          git add assets/contributions.svg assets/signal.svg
+          if git diff --cached --quiet; then
+            echo "Stats are already up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh profile stats"
+          git push
